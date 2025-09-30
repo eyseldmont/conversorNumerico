@@ -83,12 +83,12 @@
             // lblResultado
             // 
             lblResultado.AutoSize = true;
+            lblResultado.Font = new Font("Lucida Sans", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblResultado.Location = new Point(467, 286);
             lblResultado.Name = "lblResultado";
-            lblResultado.Size = new Size(38, 15);
+            lblResultado.Size = new Size(22, 22);
             lblResultado.TabIndex = 6;
-            lblResultado.Text = "label2";
-            lblResultado.Visible = false;
+            lblResultado.Text = "0";
             // 
             // btnEjecutar
             // 
@@ -98,6 +98,7 @@
             btnEjecutar.TabIndex = 7;
             btnEjecutar.Text = "OK";
             btnEjecutar.UseVisualStyleBackColor = true;
+            btnEjecutar.Click += btnEjecutar_Click_1;
             // 
             // label2
             // 
@@ -108,6 +109,7 @@
             label2.Size = new Size(214, 22);
             label2.TabIndex = 8;
             label2.Text = "Convertor Numérico";
+            label2.TextAlign = ContentAlignment.BottomRight;
             // 
             // label3
             // 
