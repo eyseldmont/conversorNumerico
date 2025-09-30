@@ -8,4 +8,10 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Reference Include="Interfaces">
+      <HintPath>..\..\DLLS\Interfaces\Interfaces\bin\Debug\net8.0\Interfaces.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
 </Project>
